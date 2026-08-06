@@ -19,6 +19,6 @@ npm run dev
 
 ## Estrutura
 
-- `src/App.jsx` — componente principal com todas as telas
+- ‘./src/main.jsx’ — componente principal com todas as telas
 - `index.html` — entrada do app (PWA ready)
 - `vite.config.js` — configuração do bundler
